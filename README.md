@@ -10,7 +10,7 @@
 
 ## Install
 
-From the Antigravity Marketplace (submission pending), or install from this repository directly — the `.antigravity-plugin/plugin.json` manifest is in place. Requires Node.js: the MCP server runs via `npx -y free-mcp-search`.
+Install from this repository directly — the `.antigravity-plugin/plugin.json` manifest is in place. Requires Node.js: the MCP server runs via `npx -y free-mcp-search`.
 
 ## What you get
 
